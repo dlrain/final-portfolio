@@ -256,6 +256,20 @@ body {
   text-underline-offset: 4px;
 }
 
+/* 學習反思區塊 */
+.reflection-box {
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+}
+
+.reflection-content p {
+  line-height: 1.8;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
 /* ---------- 經歷與技能表格 ---------- */
 .site-table {
   --bs-table-bg: transparent;
@@ -318,10 +332,74 @@ body {
   background-size: 135px auto;
 }
 
-/* ---------- 手機版微調 ---------- */
+/* 技能進度條配色（延續咖啡棕 + 寶寶藍） */
+.skill-progress {
+  height: 10px;
+  border-radius: 999px;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+.skill-progress .progress-bar {
+  background-color: var(--text-heading);
+  border-radius: 999px;
+}
+
+/* 返回頁首按鈕樣式 */
+#backToTopBtn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--text-heading);
+  color: var(--bg-blue);
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 999;
+}
+#backToTopBtn.show {
+  opacity: 1;
+  visibility: visible;
+}
+#backToTopBtn:hover {
+  transform: translateY(-4px);
+}
+/* ---------- 全域防爆版保護（避免水平捲軸） ---------- */
+html, body {
+  overflow-x: hidden;
+}
+
+img, iframe, audio {
+  max-width: 100%;
+}
+
+/* ---------- 平板版微調（768px ~ 991px） ---------- */
+@media (max-width: 991px) {
+  .namecard-banner {
+    padding: 2rem 2rem;
+    background-size: 100px auto;
+  }
+
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .life-grid {
+    max-width: 640px;
+  }
+}
+
+/* ---------- 手機版微調（767px 以下，涵蓋 375px） ---------- */
 @media (max-width: 767px) {
   .namecard-banner {
     padding: 1.8rem 1.5rem 5.5rem;
+    background-size: 95px auto;
+    background-position: right 14px bottom 12px;
   }
 
   .hero-text {
@@ -336,7 +414,7 @@ body {
   .section-padding {
     padding: 3rem 0;
   }
-  
+
   .site-footer {
     background-size: 65px auto;
     background-position: right 14px bottom 8px;
