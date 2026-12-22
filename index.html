@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>李沛霏 Faye Li</title>
+  <title>李沛霏72 | 個人作品集</title>
+  <!-- 瀏覽器分頁小圖示 Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.ico">
 
   <!-- Google Fonts：Cormorant Garamond 襯線標題 + Noto Serif TC + Inter / Noto Sans TC -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,15 +26,17 @@
   <!-- 導覽列 -->
   <nav class="navbar navbar-expand-lg sticky-top site-nav">
     <div class="container">
-      <a class="navbar-brand heading-font" href="#">Faye Li</a>
+      <a class="navbar-brand heading-font" href="#">李沛霏 | Faye Li</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
         <ul class="navbar-nav gap-lg-4">
           <li class="nav-item"><a class="nav-link" href="#about">關於</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">學經歷</a></li>
           <li class="nav-item"><a class="nav-link" href="#portfolio">作品集</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">經歷</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reflections">反思</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">技能</a></li>
           <li class="nav-item"><a class="nav-link" href="#interests">生活</a></li>
         </ul>
       </div>
@@ -50,7 +54,7 @@
                 <img src="assets/images/profile pic.jpg" alt="Faye picture" class="hero-avatar">
             <div class="hero-text">
                 <h1 class="heading-font hero-title">李沛霏</h1>
-                <p class="hero-bio">國立台北教育大學資訊科學系二年級。</p>
+                <p class="hero-bio">國立台北教育大學資訊科學系二年級，出於興趣輔系文創系，想修關於管理的課程，還在探索自己在資安領域及資管領域的興趣。</p>
                 <p class="hero-bio">ISFJ，喜歡閱讀、攝影、聽音樂、穿搭、旅行、跑咖、看展覽。</p>
                 <p class="hero-bio">是個文靜的人，但國中小都是體育班，練過競走、籃球、游泳，現在打系排。</p>
                 <p class="hero-tags">
@@ -95,7 +99,40 @@
     </div>
   </header>
 
-  <!-- 2. 作品集 -->
+<!-- 個人學經歷 -->
+<section id="experience" class="section-padding">
+  <div class="container">
+    <div class="section-divider mb-4">
+      <h2 class="heading-font">學經歷</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h3 class="heading-font h5 mb-2">教育背景與經歷</h3>
+        <p class="detail-text mb-0">
+          國立臺北教育大學 資訊科學系二年級。<br>
+          曾擔任AIDi+數位學伴並參與教學研習。
+        </p>
+      </div>
+
+      <div class="col-md-4">
+        <h3 class="heading-font h5 mb-2">專業工具與能力</h3>
+        <p class="detail-text mb-0">
+          HTML5、CSS3、Bootstrap 5、VS Code、GitHub Pages、Gemini、Suno AI、Lyria 3.5、基礎影音剪輯。
+        </p>
+      </div>
+
+      <div class="col-md-4">
+        <h3 class="heading-font h5 mb-2">未來職涯規劃</h3>
+        <p class="detail-text mb-0">
+          資安或資管方向（仍在探索中）。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- 作品集 -->
   <section id="portfolio" class="section-padding">
     <div class="container">
       <div class="section-divider mb-5">
@@ -147,88 +184,213 @@
             <div class="row g-4 text-start course-split">
                 <!-- 左欄：Multimedia with AI -->
                 <div class="col-md-6">
-                    <h4 class="heading-font h6 mb-3 course-subtitle-badge">Multimedia with AI</h4>
-                    <p class="detail-text mb-2">
-                        從中我學到了更精準的下AI prompt以及多媒體素材生成與運用，經過期中專案的製作經驗，後來在課外我也更注意到AI生成多媒體影片的內容。
-                        像是我發現了一名創作者foyege24，他的影片超乎一般AI影片水準，仔細從他的教學影片中，我發現是因為他非常細緻的prompt，
-                        才會讓AI生成出創作者本人預想到的分鏡鏡頭而不是隨機生成，經典電影會有的精采運鏡和細膩近乎真人演員的動作表情就是他的AI生成影片品質高於其他人的關鍵。
-                    </p>
-                    <!-- 嵌入預覽 PDF -->
-                     <a href="assets/files/0922_Gemini Nano Banana打造創意圖像.pdf" target="_blank" class="card-link">0922 Gemini Nano Banana打造創意圖像 →</a>
-                    <div class="pdf-preview-box mb-3">
-                        <iframe src="assets/files/0922_Gemini Nano Banana打造創意圖像.pdf" width="100%" height="450px"
-                            style="border: 1px solid var(--border-color); border-radius: 6px;" title="PDF 作品預覽">
-                        </iframe>
-                    </div>
-                    
-                    <a href="assets/files/0929_從 AI 商品到廣告文案.pdf" target="_blank" class="card-link">0929 從AI商品到廣告文案 →</a>
-                    <div class="pdf-preview-box mb-3">
-                        <iframe src="assets/files/0929_從 AI 商品到廣告文案.pdf" width="100%" height="450px"
-                            style="border: 1px solid var(--border-color); border-radius: 6px;" title="PDF 作品預覽">
-                        </iframe>
-                    </div>
-                    
-                    <div class="work-item mt-4">
-                        <p class="card-link mb-2">1006 Google Lyria 3.5 生成式音樂</p>
-                        <audio id="myWorkAudio" src="assets/audio/1006_Google Lyria 3.5 生成式音樂.mp3" controls
-                            class="w-100 mb-2"></audio>
-                    </div>
-                    <div class="work-item mt-4 mb-4">
-                        <a href="https://suno.com/s/FesNi3fZgPIYMAkx" target="_blank" class="card-link">1003 Suno AI 音樂創作 →</a>
-                    </div>
-                    <div class="work-item mt-4 mb-4">
-                        <a href="https://youtu.be/CPHVr_qnfF0" target="_blank" class="card-link">期中專案 "Welcome Home" →</a>
-                        <div class="ratio ratio-16x9">
-                            <iframe src="https://www.youtube.com/embed/CPHVr_qnfF0?si=mqAVjjWRbdNUe0Mp"
-                                title="YouTube video player" style="border: 1px solid var(--border-color); border-radius: 6px;"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-                            </iframe>
-                        </div>
-                    </div>
-                </div>
-                <!-- 右欄：HTML + CSS -->
-                <div class="col-md-6">
-                    <h4 class="heading-font h6 mb-3 course-subtitle-badge">HTML + CSS</h4>
-                    <p class="detail-text mb-2">
-                        從中我學到了大一通識課沒教的HTML和CSS語法，我也融入了在當時學過的Carousel進去期末網站製作。
-                        未來，我期許自己持續豐富自己的經歷，並將更多學習的經驗與反思更新在此網站當作自己的履歷及名片。
-                    </p>
-                    <!-- 1124 表單 -->
-                    <div class="work-item mb-4">
-                        <a href="html和css作業/1124_表單.html" target="_blank" class="card-link">1124 表單 →</a>
-                        <a href="html和css作業/1124_表單.html" target="_blank" class="d-block mb-2">
-                            <img src="assets/images/1124.png" alt="1124 表單預覽" class="course-work-img">
-                        </a>
-                    </div>
-                
-                    <!-- 1201 CSS Basics -->
-                    <div class="work-item mb-4">
-                        <a href="html和css作業/1201_CSS Basics - Styling Your Web Page.html" target="_blank" class="card-link">1201 CSS Basics →</a>
-                        <a href="html和css作業/1201_CSS Basics - Styling Your Web Page.html" target="_blank" class="d-block mb-2">
-                            <img src="assets/images/1201.png" alt="1201 CSS Basics 預覽" class="course-work-img">
-                        </a>
-                    </div>
-                
-                    <!-- 1208 社團招生頁 -->
-                    <div class="work-item mb-4">
-                        <a href="html和css作業/1208_CSS 實作練習：社團招生頁.html" target="_blank" class="card-link">1208 社團招生頁 →</a>
-                        <a href="html和css作業/1208_CSS 實作練習：社團招生頁.html" target="_blank" class="d-block mb-2">
-                            <img src="assets/images/1208.png" alt="1208 社團招生頁預覽" class="course-work-img">
-                        </a>
-                    </div>
-                
-                    <!-- 1215 光影實驗室 -->
-                    <div class="work-item mb-4">
-                        <a href="html和css作業/1215_光影實驗室｜HTML 與 CSS 網頁實作/111416035-李沛霏.html" target="_blank" class="card-link">1215 光影實驗室｜HTML與CSS網頁實作 →</a>
-                        <a href="html和css作業/1215_光影實驗室｜HTML 與 CSS 網頁實作/111416035-李沛霏.html" target="_blank" class="d-block mb-2">
-                            <img src="assets/images/1215.png" alt="1215 光影實驗室預覽" class="course-work-img">
-                        </a>
-                    </div>
-                </div>
-            </div>
+                    <div class="accordion accordion-flush course-accordion" id="aiWorksAccordion">
+<h4 class="heading-font h6 mb-3 course-subtitle-badge">Multimedia With AI</h4>
+  <!-- 1. 0922 Gemini Nano Banana -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work0922">
+        0922｜《我的礁島想像》Gemini Nano Banana
+      </button>
+    </h2>
+    <div id="work0922" class="accordion-collapse collapse" data-bs-parent="#aiWorksAccordion">
+      <div class="accordion-body">
+        <p class="detail-text mb-2">
+          <strong>創作理念：</strong>主題發想是來自我生活中看到的展覽，為了讓AI生成的圖片表現出我想像中光的質感，我不斷修改提示詞，從此份作業練習到了如何精準細膩的下提示詞，後來回過頭發現，對我的期中專案有不小幫助。
+        </p>
+        <p class="detail-text small mb-2">使用工具：Gemini Nano Banana</p>
+        <a href="assets/files/0922_Gemini Nano Banana打造創意圖像.pdf" target="_blank" class="card-link d-inline-block mb-2">開啟 PDF 完整報告 →</a>
+        <div class="ratio ratio-4x3 mt-2">
+          <iframe src="assets/files/0922_Gemini Nano Banana打造創意圖像.pdf" title="0922 PDF"></iframe>
         </div>
-        
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 0929 從 AI 商品到廣告文案 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work0929">
+        0929｜從 AI 商品到廣告文案
+      </button>
+    </h2>
+    <div id="work0929" class="accordion-collapse collapse" data-bs-parent="#aiWorksAccordion">
+      <div class="accordion-body">
+        <p class="detail-text mb-2">
+          <strong>創作理念：</strong>我從日常在社交媒體看過的創作者得到啟發，利用AI生成圖片及文案，設計出既吸引人又實用的商品。
+        </p>
+        <p class="detail-text small mb-2">使用工具：Gemini Nano Banana</p>
+        <a href="assets/files/0929_從 AI 商品到廣告文案.pdf" target="_blank" class="card-link d-inline-block mb-2">開啟 PDF 完整報告 →</a>
+        <div class="ratio ratio-4x3 mt-2">
+          <iframe src="assets/files/0929_從 AI 商品到廣告文案.pdf" title="0929 PDF"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. 1006 Google Lyria 3.5 生成式音樂 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1006">
+        1006｜Google Lyria 3.5 生成式音樂
+      </button>
+    </h2>
+    <div id="work1006" class="accordion-collapse collapse" data-bs-parent="#aiWorksAccordion">
+      <div class="accordion-body">
+        <p class="detail-text mb-2">
+          創作理念：我以自己最喜愛的季節——冬天做為發想，以和緩的音樂表現出冬日中小屋的溫暖氣氛。
+        </p>
+        <p class="detail-text small mb-3">使用工具：Google Lyria 3.5</p>
+        <audio id="myWorkAudio" src="assets/audio/1006_Google Lyria 3.5 生成式音樂.mp3" controls class="w-100 mb-2"></audio>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. 1003 Suno AI 音樂創作 -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1003">
+        1003｜Suno AI，獨一無二的音樂創作
+      </button>
+    </h2>
+    <div id="work1003" class="accordion-collapse collapse" data-bs-parent="#aiWorksAccordion">
+      <div class="accordion-body">
+        <p class="detail-text mb-2">
+          創作理念：歌曲風格詞我設定了
+          Britpop rock ballad, nostalgic and anthemic, 84 BPM, ringing grand piano electric guitars and dynamic live drums, dual gritty male vocals in harmony duet, warm vintage 90s analogue mix. The song builds into a majestic sing-along chorus with soaring guitar leads. 
+          我在設定Styles時，有先跟Gemini討論了如何在速度和樂器積木呈現我喜歡的Soft rock和Britpop曲風，再以綠洲合唱團做為參考，人聲積木中選定了雙人男聲的和聲。 
+          之前在通識課我也用過SUNO來製作過音樂，但當時沒有教到Styles可以用積木方式設定的很完整，只用了Simple模式來簡述歌曲就製作，導致當時的成品非常不理想也稱不上好聽。因此學到這個公式並應用後，我對於AI能夠精準生成出符合我想像且高品質的音樂感到非常驚豔，顛覆了我對AI歌曲的印象，原來之前覺得很難聽都是因為沒說明清楚提示詞，只能憑運氣生成出音樂。
+        </p>
+        <p class="detail-text small mb-2">使用工具：Suno AI</p>
+        <a href="https://suno.com/s/FesNi3fZgPIYMAkx" target="_blank" class="card-link">前往 Suno 聆聽完整作品 →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. 期中專案 Welcome Home -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#workMidterm">
+        期中專案｜《Welcome Home》
+      </button>
+    </h2>
+    <div id="workMidterm" class="accordion-collapse collapse" data-bs-parent="#aiWorksAccordion">
+      <div class="accordion-body">
+        <p class="detail-text mb-2">
+          創作理念：來自於我很喜歡有反差的故事，像是歐亨利式結局的故事，因此我自己想了一個。
+          製作過程：雖然我很努力要融入專案管理的精神，但我可能還欠缺了管理人和時間的能力，因此最後的成品沒有很符合我的期待。
+          學習收穫：這次對我來說失敗的經驗，讓我在生活中更注意到AI生成多媒體影片的內容。像是我發現了一名創作者foyege24，他的影片超乎一般AI影片水準，仔細從他的教學影片中，我發現是因為他非常細緻的prompt， 才會讓AI生成出創作者本人預想到的分鏡鏡頭而不是隨機生成，經典電影會有的精采運鏡和細膩近乎真人演員的動作表情就是他的AI生成影片品質高於其他人的關鍵。
+        </p>
+        <p class="detail-text small mb-3">使用工具：Gemini、Google Flow、Manus、clideo、Suno
+        </p>
+        <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/CPHVr_qnfF0?si=mqAVjjWRbdNUe0Mp" title="Welcome Home" allowfullscreen></iframe>
+        </div>
+        <a href="assets/files/AI生成動畫.pdf" target="_blank" class="card-link d-inline-block mb-2">開啟 PDF 完整報告 →</a>
+        <div class="ratio ratio-4x3 mt-2">
+          <iframe src="assets/files/AI生成動畫.pdf" title="0922 PDF"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+                </div>
+
+                <!-- 右欄：HTML + CSS（手風琴收合版，與左欄風格一致） -->
+<div class="col-md-6">
+  <h4 class="heading-font h6 mb-3 course-subtitle-badge">HTML + CSS</h4>
+
+  <div class="accordion accordion-flush course-accordion" id="htmlWorksAccordion">
+
+    <!-- 1. 1124 表單 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1124">
+          1124｜HTML 表單實作
+        </button>
+      </h2>
+      <div id="work1124" class="accordion-collapse collapse" data-bs-parent="#htmlWorksAccordion">
+        <div class="accordion-body">
+          <p class="detail-text mb-2">
+            練習內容：各種 input 型別、下拉選單與按鈕結構設計。
+          </p>
+          <p class="detail-text small mb-2">使用工具：HTML5</p>
+          <a href="html和css作業/1124_表單.html" target="_blank" class="d-block mb-2">
+            <img src="assets/images/1124.png" alt="1124 表單預覽" class="course-work-img">
+          </a>
+          <a href="html和css作業/1124_表單.html" target="_blank" class="card-link">開啟完整網頁 →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 1201 CSS Basics -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1201">
+          1201｜CSS Basics - Styling Your Web Page
+        </button>
+      </h2>
+      <div id="work1201" class="accordion-collapse collapse" data-bs-parent="#htmlWorksAccordion">
+        <div class="accordion-body">
+          <p class="detail-text mb-2">
+            練習內容：初次運用CSS選擇器調整字體、配色與間距。
+          </p>
+          <p class="detail-text small mb-2">使用工具：HTML5、CSS3</p>
+          <a href="html和css作業/1201_CSS Basics - Styling Your Web Page.html" target="_blank" class="d-block mb-2">
+            <img src="assets/images/1201.png" alt="1201 CSS Basics 預覽" class="course-work-img">
+          </a>
+          <a href="html和css作業/1201_CSS Basics - Styling Your Web Page.html" target="_blank" class="card-link">開啟完整網頁 →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. 1208 社團招生頁 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1208">
+          1208｜CSS 實作練習：社團招生頁
+        </button>
+      </h2>
+      <div id="work1208" class="accordion-collapse collapse" data-bs-parent="#htmlWorksAccordion">
+        <div class="accordion-body">
+          <p class="detail-text mb-2">
+            練習內容：更改部分語法，熟悉CSS操作。
+          </p>
+          <p class="detail-text small mb-2"><strong>使用工具：</strong>HTML5、CSS3</p>
+          <a href="html和css作業/1208_CSS 實作練習：社團招生頁.html" target="_blank" class="d-block mb-2">
+            <img src="assets/images/1208.png" alt="1208 社團招生頁預覽" class="course-work-img">
+          </a>
+          <a href="html和css作業/1208_CSS 實作練習：社團招生頁.html" target="_blank" class="card-link">開啟完整網頁 →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 1215 光影實驗室 -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1215">
+          1215｜光影實驗室｜HTML 與 CSS 網頁實作
+        </button>
+      </h2>
+      <div id="work1215" class="accordion-collapse collapse" data-bs-parent="#htmlWorksAccordion">
+        <div class="accordion-body">
+          <p class="detail-text mb-2">
+            練習內容：更改部分語法，熟悉CSS操作。
+          </p>
+          <p class="detail-text small mb-2"><strong>使用工具：</strong>HTML5、CSS3</p>
+          <a href="html和css作業/1215_光影實驗室｜HTML 與 CSS 網頁實作/111416035-李沛霏.html" target="_blank" class="d-block mb-2">
+            <img src="assets/images/1215.png" alt="1215 光影實驗室預覽" class="course-work-img">
+          </a>
+          <a href="html和css作業/1215_光影實驗室｜HTML 與 CSS 網頁實作/111416035-李沛霏.html" target="_blank" class="card-link">開啟完整網頁 →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="portfolio-list mx-auto">
         <div id="item-aidi" class="portfolio-item">
           <h3 class="heading-font h4 mb-3">AIDi+ 數位學伴</h3>
           <p class="detail-text mb-0">
@@ -239,55 +401,106 @@
     </div>
   </section>
 
-  <!-- 3. 經歷與技能 -->
-  <section id="skills" class="section-padding">
-    <div class="container">
-      <div class="section-divider mb-5">
-        <h2 class="heading-font">經歷與技能</h2>
-      </div>
-      <div class="row g-5">
-        <div class="col-lg-6">
-          <table class="table site-table">
-            <tbody>
-              <tr>
-                <td class="year-col">2026</td>
-                <td>參與AIDi+數位學伴＆相關教學研習</td>
-              </tr>
-              <tr>
-                <td class="year-col">2025</td>
-                <td>就讀國立臺北教育大學資訊科學系</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+  <!-- 學習心得與反思 -->
+<section id="reflections" class="section-padding">
+  <div class="container">
+    <div class="section-divider mb-4">
+      <h2 class="heading-font">學習心得與反思</h2>
+    </div>
+    <div class="card site-card p-4 p-md-5 border-0 shadow-sm">
+      <p class="detail-text mb-3" style="line-height: 1.9;">
+        這學期最大的收穫，是學會大一通識課接觸過但沒深入細教的HTML和CSS語法，我也融入了在當時學過的Carousel進去期末網站製作。
+        在所有作品中，我最滿意的是期末網站專案，我選了自己喜歡的咖啡色+寶寶藍為網站主色和輔助色，字體的選擇則是參考我喜歡的Notion介面，過往使用Notion時總想同時搭配襯線字體和無襯線字體，現在在設計網站時終於能做到。
+        在設計網站的過程中，我把介紹自己作為主軸，我也期許未來我能持續豐富自己的經歷，並將更多學習的經驗與反思更新在此網站當作自己的履歷及名片。 
+        製作過程中遇到了一些困難大多來自於對Bootstrap還不是很熟悉，只好一直詢問AI，我打算在課程結束後持續精進這部分。
+      </p>
+    </div>
+  </div>
+</section>
 
-        <div class="col-lg-6">
-          <table class="table site-table">
-            <tbody>
-              <tr>
-                <td>C++</td>
-                <td class="text-end">★★☆☆☆</td>
-              </tr>
-              <tr>
-                <td>Python</td>
-                <td class="text-end">★★☆☆☆</td>
-              </tr>
-              <tr>
-                <td>HTML / CSS / Bootstrap 5</td>
-                <td class="text-end">★★★☆☆</td>
-              </tr>
-              <tr>
-                <td>Java</td>
-                <td class="text-end">★☆☆☆☆</td>
-              </tr>
-            </tbody>
-          </table>
+<!-- 個人技能（無卡片反白，保留咖啡棕進度條） -->
+<section id="skills" class="section-padding">
+  <div class="container">
+    <div class="section-divider mb-4">
+      <h2 class="heading-font">技能</h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">HTML / CSS / Bootstrap 5</span>
+          <span class="detail-text">75%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="HTML CSS" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 75%"></div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">AI 圖像生成 &amp; 文案撰寫</span>
+          <span class="detail-text">80%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="AI Image" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 80%"></div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">AI 音樂生成（Lyria / Suno）</span>
+          <span class="detail-text">80%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="AI Music" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 80%"></div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">網頁設計 &amp; 影音剪輯</span>
+          <span class="detail-text">75%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="Web and Video" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 75%"></div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">C++</span>
+          <span class="detail-text">70%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="C++" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 70%"></div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">Python</span>
+          <span class="detail-text">65%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="Python" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 65%"></div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex justify-content-between mb-1">
+          <span class="detail-text">Java</span>
+          <span class="detail-text">60%</span>
+        </div>
+        <div class="progress skill-progress" role="progressbar" aria-label="Java" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 60%"></div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 4. 生活 -->
+
+  <!-- 生活 -->
   <section id="interests" class="section-padding">
     <div class="container">
       <div class="section-divider mb-5">
@@ -299,7 +512,7 @@
           <div class="card h-100 site-card">
             <img src="assets/images/museum.jpg" class="card-img-top life-img">
             <div class="card-body py-3">
-              <p class="card-text heading-font text-center mb-0">(museum)</p>
+              <p class="card-text heading-font text-center mb-0">(exhibitions)</p>
             </div>
           </div>
         </div>
@@ -339,7 +552,7 @@
           <div class="card h-100 site-card">
             <img src="assets/images/food.jpg" class="card-img-top life-img">
             <div class="card-body py-3">
-              <p class="card-text heading-font text-center mb-0">(food)</p>
+              <p class="card-text heading-font text-center mb-0">(foodie)</p>
             </div>
           </div>
         </div>
